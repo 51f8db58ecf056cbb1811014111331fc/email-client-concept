@@ -5,7 +5,7 @@
   </picture>
 </p>
 
-<p align="center">Concept for a Gmail client that works like a chat app.</p>
+<p align="center">A Gmail client that works like a chat app.</p>
 
 <p align="center">
   <img src="https://img.shields.io/badge/status-concept-1F6FC4" alt="Status: concept">
@@ -19,9 +19,7 @@
   </picture>
 </p>
 
-This is a design for a Gmail client where all email with one person is in one chat. Gmail threads show up as subjects inside that chat.
-
-There is nothing to install. The recordings are from a mock, and the people and emails in it are made up.
+We already do most of our talking in chat apps, and nothing stops email from working the same way. Here, all email with one person is in one chat. Each thread becomes a subject inside that chat, and you can still open it as a normal email.
 
 ## Features
 
