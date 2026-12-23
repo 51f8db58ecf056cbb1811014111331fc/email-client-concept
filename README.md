@@ -9,7 +9,6 @@
 
 <p align="center">
   <img src="https://img.shields.io/badge/status-concept-1F6FC4" alt="Status: concept">
-  <img src="https://img.shields.io/badge/type-interactive%20mock-6B7280" alt="Type: interactive mock">
 </p>
 
 <p align="center">
@@ -115,3 +114,14 @@ We already do most of our talking in chat apps, and nothing stops email from wor
 </td>
 </tr>
 </table>
+
+---
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="media/logo-dark.webp">
+    <img src="media/logo-light.webp" alt="A pinwheel of four quarter circles" height="72">
+  </picture>
+</p>
+
+<p align="center">© 2026 Haris Rancevas. All rights reserved.</p>
