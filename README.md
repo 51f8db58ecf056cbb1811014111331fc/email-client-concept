@@ -19,7 +19,7 @@
   </picture>
 </p>
 
-We already do most of our talking in chat apps, and nothing stops email from working the same way. Here, all email with one person is in one chat. Each thread becomes a subject inside that chat, and you can still open it as a normal email.
+We already do most of our talking in chat apps, and nothing stops email from working the same way. Here, all your emails with one person are in one chat. Each thread becomes a subject inside that chat, and you can still open it as a normal email.
 
 ## Features
 
