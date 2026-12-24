@@ -91,4 +91,4 @@ We already do most of our talking in chat apps, and nothing stops email from wor
   </picture>
 </p>
 
-<p align="center">© 2026 Haris Rancevas. All rights reserved.</p>
+<p align="center">© 2026 Haris Rancevas. Released under <a href="LICENSE">GPL-3.0</a>.</p>
