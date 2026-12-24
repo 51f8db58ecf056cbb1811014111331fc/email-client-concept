@@ -8,7 +8,7 @@
 <p align="center">A Gmail client that works like a chat app.</p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/status-concept-1F6FC4" alt="Status: concept">
+  <img src="https://img.shields.io/badge/status-WIP-1F6FC4" alt="Status: work in progress">
 </p>
 
 <p align="center">
