@@ -1,7 +1,7 @@
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="media/logo-dark.webp">
-    <img src="media/logo-light.webp" alt="Jelbo" width="85">
+    <img src="media/logo-light.webp" alt="Jelbo" width="152">
   </picture>
 </p>
 
