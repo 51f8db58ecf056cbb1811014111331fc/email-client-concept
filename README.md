@@ -90,5 +90,3 @@ We already do most of our talking in chat apps, and nothing stops email from wor
     <img src="media/logo-light.webp" alt="Crossjelly" width="219">
   </picture>
 </p>
-
-<p align="center">Released under <a href="LICENSE">GPL-3.0</a>.</p>
