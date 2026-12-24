@@ -1,7 +1,7 @@
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="media/logo-dark.webp">
-    <img src="media/logo-light.webp" alt="Crossjelly" width="150">
+    <img src="media/logo-light.webp" alt="Crossjelly" width="75">
   </picture>
 </p>
 
@@ -87,6 +87,6 @@ We already do most of our talking in chat apps, and nothing stops email from wor
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="media/logo-dark.webp">
-    <img src="media/logo-light.webp" alt="Crossjelly" width="110">
+    <img src="media/logo-light.webp" alt="Crossjelly" width="60">
   </picture>
 </p>
